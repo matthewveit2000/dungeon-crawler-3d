@@ -188,3 +188,8 @@ distinct request as its own line with its status (`Done`, `Partial`, `Open`, `Pr
 - Every row on every data tab has a `Change Request` column plus a `General Requests` table on `Overview & Requests`; syncing preserves unread `Change Request` comments by stable row ID, and implementing requests clears the comment cell and logs a 1-line receipt in `Completed Log`. — `Done` — `D-061` (`scripts/test-sync-game-sheet.py::test_preserves_unread_change_requests_and_completed_log_across_sync`)
 - Save the Sheet ID in the repo (`docs/GAME_SHEET.json`) and establish a standing rule (`AGENTS.md` §4) + repeatable script (`scripts/sync-game-sheet.py`) so future sessions automatically keep the sheet synced after editing game data. — `Done` — `D-061` (`scripts/test-sync-game-sheet.py::test_formatting_requests_cover_all_tabs`)
 
+## 2026-12-20
+
+### FB-027 — "Let’s start by fixing the character and mobs. They need to look much better. Start by reviewing each one and recommending the highest value ways of making them look better. Send me images of each one followed by your recommendationss"
+- Review all characters and mobs with individual images and highest-value visual upgrade recommendations. — `In Progress`
+- Overhaul character and mob visuals so they look dramatically better (pending approval of recommendations). — `Open`
